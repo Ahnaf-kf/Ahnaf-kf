@@ -5,7 +5,7 @@ I have worked as a **Digitalyst** intern (Tech - BSS - AppDev) at **Banglalink D
 
 - 📚 I’m currently learning about Computational Genomics and Bioinformatics
 - 👨‍💻 I’m working on a few projects involving genomics
-- 🌟 About me: I like music, ornithology, astro and wildlife photography
+- 🌟 About me: I like music, archery (AGB - Barebow), palaeontology, astro and wildlife photography
 <!--- 
 - 💞️ I’m looking to collaborate on ...
 - 📫 How to reach me ...
